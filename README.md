@@ -56,25 +56,20 @@ FloodSaathi provides a centralized platform where users can communicate their ne
 
 ### Run the Application
 
-**1. Clone the repository**
 
-```bash
-git clone https://github.com/YOUR-USERNAME/FloodSaathi.git
-```
-
-**2. Navigate to the project folder**
+**1. Navigate to the project folder**
 
 ```bash
 cd FloodSaathi
 ```
 
-**3. Build and start the application**
+**2. Build and start the application**
 
 ```bash
 docker compose up --build
 ```
 
-**4. Open the application**
+**3. Open the application**
 
 http://localhost:3000
 
